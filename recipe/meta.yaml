@@ -3,7 +3,7 @@
 
 package:
   name: r-text2vec
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7354502ae7f1d20e59d409c023466c6028006cbd688bc6c52e0b30c9f3a69694
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
